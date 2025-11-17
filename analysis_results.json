@@ -1,0 +1,65 @@
+{
+  "timestamp": "2025-11-17T16:54:33.070605",
+  "source": "ПриватБанк API",
+  "currencies": [
+    "USD",
+    "SEK"
+  ],
+  "base_currency": "UAH",
+  "analysis_columns": [
+    "USD_Avg",
+    "SEK_Avg",
+    "USD_SEK_Ratio"
+  ],
+  "period": {
+    "start": "2025-05-21",
+    "end": "2025-11-17",
+    "days": 180
+  },
+  "trends": {
+    "USD_Avg": {
+      "r2_linear": 0.023518287127520354,
+      "r2_quadratic": 0.24037382805450092
+    },
+    "SEK_Avg": {
+      "r2_linear": 0.3912609684204431,
+      "r2_quadratic": 0.46699394881227485
+    },
+    "USD_SEK_Ratio": {
+      "r2_linear": 0.29057103873755374,
+      "r2_quadratic": 0.29147063902501724
+    }
+  },
+  "statistics": {
+    "USD_Avg": {
+      "name": "USD_Avg",
+      "mean": 41.59498055555555,
+      "variance": 0.06395830671477348,
+      "std": 0.2528997957982044,
+      "min": 41.1237,
+      "max": 42.0836,
+      "median": 41.56365,
+      "size": 180
+    },
+    "SEK_Avg": {
+      "name": "SEK_Avg",
+      "mean": 4.372156111111111,
+      "variance": 0.0025273044875853547,
+      "std": 0.05027230338452133,
+      "min": 4.2542,
+      "max": 4.4862,
+      "median": 4.3791,
+      "size": 180
+    },
+    "USD_SEK_Ratio": {
+      "name": "USD_SEK_Ratio",
+      "mean": 9.514695276366352,
+      "variance": 0.01218790456381177,
+      "std": 0.11039884312714408,
+      "min": 9.24807402915347,
+      "max": 9.81721592778901,
+      "median": 9.518902064319366,
+      "size": 180
+    }
+  }
+}
